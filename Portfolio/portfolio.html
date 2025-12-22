@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class = "navbar">
+        <h3>My portfolio</h3>
+        <ul class ="navlinks" >
+            <button><li><a href="#">Home</a></li></button>
+           <button> <li><a href="#about">About</a></li></button>
+            <button><li><a href="#projects">Projects</a></li></button>
+            <button><li><a href="#contact">Contact</a></li></button>
+        </ul>
+        </nav>
+    
+    <section id="Home">
+    <div class="container" >
+      <img
+        class="left-container"
+        src="https://avatar.iran.liara.run/public/44"
+        alt="Avatar icon"
+      />
+      <div class="right-container">
+        <h1>Intro</h1>
+        <h2>Supreme Adhikari</h2>
+        <h4>Welcome to my portfolio</h4>
+
+        <button>Learn More</button>
+      </div>
+    </div>
+    </section>
+    <section id = "about">
+        <h1>About</h1>
+        <table > 
+            <tr>
+                <th>SN</th>
+                <th>Title</th>
+                <th>GPA</th>
+                <th>Year</th>
+                <th>Institute</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>SEE</td>
+                <td>3.85</td>
+                <td>2020</td>
+                <td>Little Angels' School</td>
+
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Plus Two</td>
+                <td>3.8</td>
+                <td>2022</td>
+                <td>Omega International College</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Bachelor's in Computer Engineering</td>
+                <td>-</td>
+                <td>Present</td>
+                <td>Kantipur Engineering College</td>
+        </table>
+
+    </section>
+<section id = "projects">
+  <h1>Projects</h1>
+<table style="width:100%; border-collapse:collapse;">
+
+    <tr>
+        <th>Day / Time</th>
+        <th>07:00-07:50</th>
+        <th>07:50-08:40</th>
+        <th>08:40-09:30</th>
+        <th>09:30-10:20</th>
+        <th>10:20-11:10</th>
+        <th>11:10-12:00</th> 
+        <th>12:00-12:50</th>
+        <th>12:50-13:40</th>
+        <th>13:40-14:30</th>
+        <th>14:30-15:20</th>
+    </tr>
+
+  
+    <tr>
+        <td>SUNDAY</td>
+        <td colspan="3">Database Management System (NiA)</td>
+        <td>Break</td>
+        <td colspan="2">Computer Networks and Security (AKC)</td>
+        <td>Break</td>
+        <td>Computer Organization and Architecture (AS)</td>
+        <td colspan="2">Break</td>
+    </tr>
+
+   
+    <tr>
+        <td>MONDAY</td>
+        <td colspan="2">Web Application Programming (UP)</td>
+        <td colspan="2">Break</td>
+        <td colspan="3" style="background: lightblue;">Computer Networks and Security Lab (AKC + BiD)</td>
+        <td colspan="2">Advance Python Programming for Data Science (Akk)</td>
+        <td>Break</td>
+       
+    </tr>
+
+    
+    <tr>
+        <td>TUESDAY</td>
+        <td colspan="2">Database Management System (NiA)</td>
+        <td colspan="2">Web Application Programming(UP)</td>
+        <td>Break</td>
+        <td colspan="2">Probability and Statistics (DDG)</td>
+        <td colspan="3" style="background:lightblue;">WAP Lab (SaS + PrT)</td>
+    </tr>
+
+  
+    <tr>
+        <td>WEDNESDAY</td>
+        <td colspan="2">Computer Organization and Architecture (AS)</td>
+        <td>Break</td>
+        <td>Computer Networks and Security (AKC)</td>
+        <td>Break</td>
+        <td colspan="2">Advance Python Programming for Data Science (Akk)</td>
+        <td colspan="3" style="background:lightblue;">COA Lab (AS + PrT) <br><hr>Minor Project (AS + RK)(Alternate)</td>
+    </tr>
+
+    
+    <tr>
+        <td>THURSDAY</td>
+        <td colspan="2">Computer Networks and Security (AKC)</td>
+        <td colspan="2">Probability and Statistics (DDG)</td>
+        <td>Break</td>
+        <td colspan="2">Computer Organization and Architecture (AS)</td>
+        <td colspan="3" style="background:lightblue;">Database Management System Lab (PrT + NiA)</td>
+    </tr>
+
+</table>
+</section>
+<section id ="contact">
+  <h1>contact</h1>
+   <form id ="myForm">
+            <label>Name:</label>
+            <input type = "text" id="name"/>
+            <label>Email:</label>
+            <input type ="email" id = "email"/>
+            <button type = "submit">Submit</button>
+
+            <p id = "error" style ="color: red;"></p>
+
+        </form>
+</section>
+  </body>
+</html>
